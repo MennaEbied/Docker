@@ -1,0 +1,1 @@
+Because containers have a temporary, writable layer, any files created during their runtime are completely destroyed and lost once the container is removed using docker rm
